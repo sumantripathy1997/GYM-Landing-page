@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* MAIN LAYOUT FIX */
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left h1 {
+    color: red;
+    font-size: 40px;
+}
+
+.tagline {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* FORM BOX */
+.container {
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* INPUTS */
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* LOGIN TEXT */
+.login-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #8a2be2;
+    text-decoration: none;
+}
