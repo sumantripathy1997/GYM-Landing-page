@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    margin: 0;
+    height: 100vh;
+    background-image:
+     linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),url("gymimage.jpg");
+    
+    background-size: cover;        
+    background-position: center; 
+    background-repeat: no-repeat; 
+    color: white;
+
+}
+.navbar{
+    display: flex;
+    align-items: right;
+    padding: 20px 60px;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+.logo span{
+    color: red;
+}
+.navlinks{
+     display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: 30px;
+    
+}
+.navlinks a{
+    text-decoration: none;
+    color: white;
+    
+}
+.navlinks li{
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    
+}
+.navliks  li.active{
+    color:red;
+}
+.signup{
+    padding: 8px 15px;
+     border-radius:  5px;
+    background:red;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+.signup:hover {
+    background-color: darkred;
+}
+.content{
+    display: flex;
+    height: 100vh ;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+.text h4{
+    font-size: 16px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.text h1{
+    font-size: 60px;
+    font-size: bold;
+}
+.text span{
+    color:red;
+}
+.btn{
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
